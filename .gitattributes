@@ -12,3 +12,11 @@
 # Scripts executados dentro dos containers Linux precisam de LF
 *.sh text eol=lf
 deploy/** text eol=lf
+
+# Bibliotecas de terceiros (jQuery, jQuery UI, jTable, Bootstrap, Modernizr):
+# fora das estatisticas de linguagem do GitHub
+src/FI.WebAtividadeEntrevista/Scripts/** linguist-vendored
+src/FI.WebAtividadeEntrevista/Content/** linguist-vendored
+# Codigo proprio continua contando
+src/FI.WebAtividadeEntrevista/Scripts/Clientes/** linguist-vendored=false
+src/FI.WebAtividadeEntrevista/Content/Site.css linguist-vendored=false
